@@ -22,6 +22,7 @@ Skills are organized by AI model/provider, with each provider directory containi
 |-----------|----------|-------|
 | `claude/` | [Claude Code](https://docs.anthropic.com/en/docs/claude-code) | Uses YAML frontmatter in SKILL.md for skill metadata |
 | `codex/`  | [Codex CLI](https://github.com/openai/codex) | Plain markdown, no frontmatter |
+| `gemini/` | [Gemini CLI](https://github.com/google-gemini/gemini-cli) | Plain markdown, no frontmatter |
 
 ## Skills
 
